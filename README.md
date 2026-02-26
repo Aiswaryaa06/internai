@@ -1,38 +1,28 @@
-🚀 InternAI – Internship Finder Web App
+InternAI – Internship Finder Web App
 
-InternAI is a full-stack web application that helps students discover, filter, and save internship opportunities easily.
-The project is built with a clean UI, RESTful backend, and a scalable architecture suitable for real-world use.
+InternAI is a full-stack web application designed to help students discover, filter, and bookmark internship opportunities efficiently.
+The project focuses on clean UI, well-structured APIs, and real-world full-stack development practices.
 
-📌 Features
-Core Features
+✨ Key Features
 
-🔍 Search internships by role, location, or tech stack
+Search internships by role, location, or tech stack
 
-🎯 Filter internships (Remote / Onsite, Paid / Unpaid)
+Filter internships (Remote / Onsite, Paid / Unpaid)
 
-⭐ Bookmark internships
+Bookmark and view saved internships
 
-📂 View saved internships
+RESTful backend API
 
-🔗 RESTful API backend
-
-Optional / Upcoming Features
-
-🔐 User authentication (Login / Signup)
-
-🤖 Recommended internships
-
-🛠 Admin panel to add/manage internships
-
-☁️ Deployment (Render / Vercel)
+Clean and responsive UI
 
 🧑‍🤝‍🧑 Team
 
-Backend: Aiswaryaa
+Backend Development: Aiswaryaa
 
-Frontend: Sharon
+Frontend Development: Sharon
 
 🛠 Tech Stack
+
 Frontend
 
 React
@@ -41,7 +31,7 @@ Tailwind CSS
 
 Backend
 
-Flask (Python)
+Flask
 
 Flask-CORS
 
@@ -51,85 +41,83 @@ Database
 
 SQLite
 
-📁 Project Structure
+📁 Backend Folder Structure
 internai-backend/
+├── app.py               # Flask app entry point
+├── config.py            # App configuration
+├── models.py            # Database models
+├── seed.py              # Sample data seeding
+├── requirements.txt     # Python dependencies
 │
-├── app.py              # Main Flask application
-├── config.py           # App configuration
-├── models.py           # Database models
-├── seed.py             # Sample data seeding
-├── requirements.txt    # Python dependencies
-├── database/
-│   └── internai.db     # SQLite database
 ├── routes/
-│   ├── internships.py  # Internship APIs
-│   └── bookmarks.py    # Bookmark APIs
-├── utils/
-│   └── helpers.py      # Utility functions
-└── venv/               # Virtual environment
+│   ├── internships.py   # Internship APIs
+│   └── bookmarks.py     # Bookmark APIs
+│
+├── database/
+│   └── internai.db      # SQLite database
+│
+└── venv/                # Virtual environment
 🔗 API Endpoints
 Internships
 
-GET /internships – Get all internships
+GET /internships – Fetch all internships
 
 GET /internships?role=&location=&tech= – Search internships
 
 Bookmarks
 
-POST /bookmarks – Save an internship
+POST /bookmarks – Bookmark an internship
 
-GET /bookmarks – View saved internships
+GET /bookmarks – View bookmarked internships
 
-(Auth endpoints will be added later)
-
-⚙️ Setup Instructions (Backend)
-1️⃣ Clone the Repository
+⚙️ Backend Setup
+1. Clone the Repository
 git clone https://github.com/your-username/internai.git
 cd internai-backend
-2️⃣ Create Virtual Environment
+2. Create & Activate Virtual Environment
 python -m venv venv
 venv\Scripts\activate   # Windows
-3️⃣ Install Dependencies
+3. Install Dependencies
 pip install -r requirements.txt
-4️⃣ Run the Server
+4. Run the Server
 python app.py
 
-Server will start at:
+Server runs at:
 
 http://localhost:5000
-🧪 Testing APIs
+🧪 API Testing
 
-Use tools like:
+APIs can be tested using:
 
-Thunder Client (VS Code)
+Thunder Client
 
 Postman
 
-Test endpoints such as:
+Example:
 
 GET http://localhost:5000/internships
-🎯 Project Goal
+🎯 Project Objective
 
-This project is built as a resume-ready full-stack application, focusing on:
+To build a resume-ready full-stack application that demonstrates:
 
-Clean architecture
+Clean code and folder structure
 
-RESTful API design
+REST API design
 
 Team collaboration
 
-Real-world problem solving
+Practical problem solving
 
-📌 Future Improvements
+🚀 Planned Enhancements
 
-JWT authentication
+User authentication (JWT)
 
-Pagination & sorting
+Internship recommendations
 
-Internship recommendation system
+Admin dashboard
 
-Production deployment
+Deployment (Render / Vercel)
 
 📄 License
 
-This project is for educational purposes.
+This project is developed for educational and learning purposes.
